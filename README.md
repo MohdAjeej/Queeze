@@ -1,26 +1,16 @@
 <h1 align="center">
-  <a href="https://safdarjamal.github.io/quiz-app/">
-    QuizApp
+  <a href="https://github.com/MohdAjeej/Queeze.git">
+    Queeze
   </a>
 </h1>
 
-<p align="center">
-  <a href="https://github.com/SafdarJamal/quiz-app/actions?query=workflow%3A%22Node.js+CI%22">
-    <img src="https://github.com/SafdarJamal/quiz-app/workflows/Node.js%20CI/badge.svg" alt="Node.js CI" />
-  </a>
-  <a href="https://github.com/SafdarJamal/quiz-app/releases">
-    <img src="https://img.shields.io/github/v/release/SafdarJamal/quiz-app" alt="GitHub Release (latest by date)" />
-  </a>
-  <a href="https://github.com/SafdarJamal/quiz-app/blob/master/LICENSE">
-    <img src="https://img.shields.io/github/license/SafdarJamal/quiz-app" alt="License" />
-  </a>
-</p>
+
 
 <p align="center">
   QuizApp is a free and open-source quiz application that lets you play fully customized quizzes right in the browser.
 </p>
 
-![QuizApp](https://github.com/SafdarJamal/quiz-app/assets/48409548/22e9696d-bab4-4aa5-a028-4a4f9ce71777)
+![Queeze](https://github.com/MohdAjeej/Queeze.git/assets/48409548/22e9696d-bab4-4aa5-a028-4a4f9ce71777)
 
 ## Built with
 
@@ -33,8 +23,8 @@
 To get a local copy of the code, clone it using git:
 
 ```
-git clone https://github.com/SafdarJamal/quiz-app.git
-cd quiz-app
+git clone https://github.com/MohdAjeej/Queeze.git
+cd Queeze
 ```
 
 Install dependencies:
@@ -49,7 +39,7 @@ Now, you can start a local web server by running:
 npm start
 ```
 
-And then open http://localhost:3000 to view it in the browser.
+And then open http://localhost:3001/ to view it in the browser.
 
 #### Available Scripts
 
@@ -64,8 +54,8 @@ In this project, you can run the following scripts:
 
 ## Credits
 
-QuizApp is built and maintained by [Safdar Jamal](https://safdarjamal.github.io).
+QuizApp is built and maintained by [Mohd Ajeej](https://github.com/MohdAjeej/Queeze.git).
 
 ## License
 
-Code released under the [MIT license](https://github.com/SafdarJamal/quiz-app/blob/master/LICENSE).
+Code released under the [MIT license](https://github.com/MohdAjeej/Queeze.git/blob/master/LICENSE).
